@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "typescript": "^7.0.2"
+  },
+  "name": "advent",
+  "version": "1.0.0",
+  "description": "adventskalender '26",
+  "main": "main.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Nina Vens",
+  "license": "ISC"
+}
