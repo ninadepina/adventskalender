@@ -8,8 +8,9 @@ interface Door {
 	pattern: Pattern;
 	deco?: string;
 	pos?: Pos;
-	title: string;
-	text: string;
+	land?: string;
+	title?: string;
+	text?: string;
 }
 
 const doors: Door[] = [
@@ -17,8 +18,9 @@ const doors: Door[] = [
 		day: 1,
 		tone: 'sage',
 		pattern: '',
-		title: 'Light the first candle',
-		text: 'Start the month slow: one warm drink, one quiet moment.'
+		land: '🇨🇭',
+		title: 'Zwitserland',
+		text: 'In dit land weten ze alles van chocolade. Voeg daar een beetje winterse gezelligheid aan toe en je hebt een heerlijke combinatie.'
 	},
 	{
 		day: 2,
@@ -26,22 +28,25 @@ const doors: Door[] = [
 		pattern: '',
 		deco: '🔴',
 		pos: 'r',
-		title: 'Bauble o’clock',
-		text: 'Hang one ornament somewhere unexpected today.'
+		land: '🇰🇷',
+		title: 'Zuid-Korea',
+		text: 'In dit land is huidverzorging bijna een wetenschap. Een goede verzorgingsroutine is hier dan ook heel serieus.'
 	},
 	{
 		day: 3,
 		tone: 'sand',
 		pattern: 'stripe',
-		title: 'Write a card',
-		text: 'Send a handwritten note to someone you haven’t spoken to in a while.'
+		land: '🇺🇸',
+		title: 'Verenigde Staten',
+		text: 'Een wereldberoemde klassieker uit dit land krijgt hier een extra luxe jasje. More is more!'
 	},
 	{
 		day: 4,
 		tone: 'red-d',
 		pattern: '',
-		title: 'Cocoa break',
-		text: 'Hot chocolate, extra marshmallows. No screens for ten minutes.'
+		land: '🇯🇲',
+		title: 'Jamaica',
+		text: 'Denk aan palmbomen, witte stranden en tropische temperaturen. Voor een klein beetje vakantiegevoel hoef je niet ver te reizen.'
 	},
 	{
 		day: 5,
@@ -49,8 +54,9 @@ const doors: Door[] = [
 		pattern: '',
 		deco: '🍭',
 		pos: 'c',
-		title: 'Sweet tooth',
-		text: 'Treat yourself to something sugary and stripy.'
+		land: '🇲🇽',
+		title: 'Mexico',
+		text: 'In dit land weten ze wel raad met maïs, kruiden en verrassende smaakcombinaties. Soms mag het best een beetje gek zijn.'
 	},
 	{
 		day: 6,
@@ -58,8 +64,9 @@ const doors: Door[] = [
 		pattern: '',
 		deco: '🎄',
 		pos: 'r',
-		title: 'Wreath day',
-		text: 'Put a bit of green on your door, desk or windowsill.'
+		land: '🇫🇮',
+		title: 'Finland',
+		text: 'In dit land is het oplossen van mysteries bijna een nationale sport. Houd je hoofd erbij, want niet alles is wat het lijkt.'
 	},
 	{
 		day: 7,
@@ -67,8 +74,9 @@ const doors: Door[] = [
 		pattern: '',
 		deco: '🧦',
 		pos: 'c',
-		title: 'Fill the stocking',
-		text: 'Pick one small gift for someone, under €5.'
+		land: '🇩🇪',
+		title: 'Duitsland',
+		text: 'Een land met een rijke geschiedenis in het brouwen en produceren van drankjes. Vandaag houden we het eens bij iets zonder alcohol.'
 	},
 	{
 		day: 8,
@@ -76,8 +84,9 @@ const doors: Door[] = [
 		pattern: '',
 		deco: '❄️',
 		pos: 'r',
-		title: 'Snow wish',
-		text: 'Look out the window and make a wish for the winter.'
+		land: '🇳🇱',
+		title: 'Nederland',
+		text: 'Een land waar je ze niet alleen op de boerderij tegenkomt, maar waar ze ook een heel andere bestemming kunnen krijgen.'
 	},
 	{
 		day: 9,
@@ -85,43 +94,49 @@ const doors: Door[] = [
 		pattern: '',
 		deco: '⛄',
 		pos: 'c',
-		title: 'Build something',
-		text: 'A snowman, a gingerbread house, a blanket fort: your pick.'
+		land: '🇮🇹',
+		title: 'Italië',
+		text: 'Dit land staat bekend om zijn liefde voor lekker eten en verfijnde lekkernijen. Soms zit het geluk in een klein, goudkleurig pakketje.'
 	},
 	{
 		day: 10,
 		tone: 'green',
 		pattern: 'dots',
-		title: 'Playlist time',
-		text: 'Make a playlist of songs that feel like December.'
+		land: '🇪🇸',
+		title: 'Spanje',
+		text: '¡Hola! In dit zonnige land weten ze hoe je van het leven geniet. Een beetje Spaanse gezelligheid mag natuurlijk niet ontbreken.'
 	},
 	{
 		day: 11,
 		tone: 'sand-l',
 		pattern: '',
-		title: 'Bake a batch',
-		text: 'Cookies, speculaas or pepernoten: bake and share.'
+		land: '🇧🇪',
+		title: 'België',
+		text: 'Dit land staat niet bepaald bekend om zijn lege wegen. Soms duurt een reisje hier langer dan je lief is.'
 	},
 	{
 		day: 12,
 		tone: 'red',
 		pattern: 'dots',
-		title: 'Candlelight dinner',
-		text: 'Turn off the big lights and eat by candles tonight.'
+		land: '🇳🇴',
+		title: 'Noorwegen',
+		text: 'In dit land zijn ze wel gewend aan lange, koude winters. Gelukkig weten ze daar hoe je het binnen gezellig en warm maakt.'
 	},
 	{
 		day: 13,
 		tone: 'sand-l',
 		pattern: '',
-		title: 'Declutter',
-		text: 'Give three things away to make room for the new year.'
+		land: '',
+		title: '',
+		text: ''
 	},
 	{
 		day: 14,
 		tone: 'sage',
 		pattern: 'stripe',
-		title: 'Winter walk',
-		text: 'Bundle up and walk somewhere you’ve never been.'
+		land: '',
+		title: '',
+		text: ''
 	},
 	{
 		day: 15,
@@ -129,8 +144,9 @@ const doors: Door[] = [
 		pattern: '',
 		deco: '🍬',
 		pos: 'l',
-		title: 'Candy cane',
-		text: 'Stir your coffee or tea with a candy cane.'
+		land: '',
+		title: '',
+		text: ''
 	},
 	{
 		day: 16,
@@ -138,39 +154,51 @@ const doors: Door[] = [
 		pattern: '',
 		deco: '🎅',
 		pos: 'c',
-		title: 'Ho ho hello',
-		text: 'Say something kind to a stranger today.'
+		land: '',
+		title: '',
+		text: ''
 	},
 	{
 		day: 17,
 		tone: 'red-d',
 		pattern: '',
-		title: 'Movie night',
-		text: 'Pick a Christmas classic and watch it under a blanket.'
+		land: '',
+		title: '',
+		text: ''
 	},
 	{
 		day: 18,
 		tone: 'green',
 		pattern: 'dots',
-		title: 'Wrap it up',
-		text: 'Wrap your presents with paper you already have at home.'
+		land: '',
+		title: '',
+		text: ''
 	},
 	{
 		day: 19,
 		tone: 'sage',
 		pattern: '',
-		title: 'Call someone',
-		text: 'Phone a friend or family member instead of texting.'
+		land: '',
+		title: '',
+		text: ''
 	},
-	{ day: 20, tone: 'red', pattern: 'dots', title: 'Lights on', text: 'Switch on every string of lights at once.' },
 	{
-		day: 21,
-		tone: 'sand-l',
+		day: 20,
+		tone: 'red',
 		pattern: '',
 		deco: '🍪',
 		pos: 'c',
-		title: 'Shortest day',
-		text: 'The longest night is here. Light a candle and stay in.'
+		land: '',
+		title: '',
+		text: ''
+	},
+	{
+		day: 21,
+		tone: 'sand-l',
+		pattern: 'dots',
+		land: '',
+		title: '',
+		text: ''
 	},
 	{
 		day: 22,
@@ -178,37 +206,32 @@ const doors: Door[] = [
 		pattern: '',
 		deco: '🛷',
 		pos: 'r',
-		title: 'Sleigh ready',
-		text: 'Pack your bag and double-check your travel plans.'
+		land: '',
+		title: '',
+		text: ''
 	},
 	{
 		day: 23,
 		tone: 'sand',
 		pattern: 'stripe',
-		title: 'Almost there',
-		text: 'Prep tomorrow’s food tonight, so you can relax.'
+		land: '',
+		title: '',
+		text: ''
 	},
 	{
 		day: 24,
 		tone: 'green',
 		pattern: '',
-		title: 'Christmas Eve',
-		text: 'Take a breath. Everything that matters is already here.'
-	},
-	{
-		day: 25,
-		tone: 'red',
-		pattern: '',
 		deco: '🎁',
 		pos: 'r',
-		title: 'Merry Christmas!',
-		text: 'Enjoy the day. The best present is the time you spend together.'
+		land: '🇮🇸',
+		title: 'Ijsland',
+		text: 'De naam van dit land verklapt eigenlijk al genoeg. Hier weten ze als geen ander wat je met lage temperaturen kunt bereiken.'
 	}
 ];
 
 const STORAGE_KEY = 'advent-opened';
 const grid = document.getElementById('grid') as HTMLDivElement;
-const hint = document.getElementById('hint') as HTMLParagraphElement;
 const previewBtn = document.getElementById('preview') as HTMLButtonElement;
 const resetBtn = document.getElementById('reset') as HTMLButtonElement;
 const modal = document.getElementById('modal') as HTMLDialogElement;
@@ -249,20 +272,6 @@ function isUnlocked(day: number): boolean {
 	if (preview) return true;
 	const now = today();
 	return now.getMonth() === 11 && now.getDate() >= day;
-}
-
-function updateHint(): void {
-	const now = today();
-	if (preview) {
-		hint.textContent = 'Preview mode is on: every door can be opened.';
-	} else if (now.getMonth() === 11) {
-		hint.textContent =
-			now.getDate() <= 25
-				? `Doors 1 to ${now.getDate()} are open. Tap one to see today’s surprise.`
-				: 'All 25 doors are open.';
-	} else {
-		hint.textContent = 'Doors open from 1 December. Use preview mode to take a look inside.';
-	}
 }
 
 function render(): void {
@@ -306,9 +315,9 @@ function openDoor(d: Door, btn: HTMLButtonElement): void {
 	saveOpened();
 	btn.classList.add('opened');
 	(document.getElementById('modal-day') as HTMLElement).textContent = `December ${d.day}`;
-	(document.getElementById('modal-emoji') as HTMLElement).textContent = d.deco ?? '✨';
-	(document.getElementById('modal-title') as HTMLElement).textContent = d.title;
-	(document.getElementById('modal-text') as HTMLElement).textContent = d.text;
+	(document.getElementById('modal-emoji') as HTMLElement).textContent = d.land ?? '✨';
+	(document.getElementById('modal-title') as HTMLElement).textContent = d.title ?? '';
+	(document.getElementById('modal-text') as HTMLElement).textContent = d.text ?? '';
 	modal.showModal();
 }
 
@@ -339,7 +348,6 @@ previewBtn.addEventListener('click', () => {
 	preview = !preview;
 	previewBtn.setAttribute('aria-pressed', String(preview));
 	previewBtn.textContent = `Preview mode: ${preview ? 'on' : 'off'}`;
-	updateHint();
 	render();
 });
 
@@ -355,7 +363,6 @@ modal.addEventListener('click', (e) => {
 });
 
 loadOpened();
-updateHint();
 render();
 tick();
 setInterval(tick, 1000);
