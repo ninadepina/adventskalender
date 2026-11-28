@@ -5,7 +5,7 @@ const doors = [
         tone: 'sage',
         pattern: '',
         land: '🇨🇭',
-        title: 'Zwitserland',
+        title: 'Zwitserland (CH)',
         text: 'In dit land weten ze alles van chocolade. Voeg daar een beetje winterse gezelligheid aan toe en je hebt een heerlijke combinatie.'
     },
     {
@@ -15,7 +15,7 @@ const doors = [
         deco: '🔴',
         pos: 'r',
         land: '🇰🇷',
-        title: 'Zuid-Korea',
+        title: 'Zuid-Korea (KR)',
         text: 'In dit land is huidverzorging bijna een wetenschap. Een goede verzorgingsroutine is hier dan ook heel serieus.'
     },
     {
@@ -23,7 +23,7 @@ const doors = [
         tone: 'sand',
         pattern: 'stripe',
         land: '🇺🇸',
-        title: 'Verenigde Staten',
+        title: 'Verenigde Staten (VS)',
         text: 'Een wereldberoemde klassieker uit dit land krijgt hier een extra luxe jasje. More is more!'
     },
     {
@@ -31,7 +31,7 @@ const doors = [
         tone: 'red-d',
         pattern: '',
         land: '🇯🇲',
-        title: 'Jamaica',
+        title: 'Jamaica (JM)',
         text: 'Denk aan palmbomen, witte stranden en tropische temperaturen. Voor een klein beetje vakantiegevoel hoef je niet ver te reizen.'
     },
     {
@@ -41,7 +41,7 @@ const doors = [
         deco: '🍭',
         pos: 'c',
         land: '🇲🇽',
-        title: 'Mexico',
+        title: 'Mexico (MX)',
         text: 'In dit land weten ze wel raad met maïs, kruiden en verrassende smaakcombinaties. Soms mag het best een beetje gek zijn.'
     },
     {
@@ -51,7 +51,7 @@ const doors = [
         deco: '🎄',
         pos: 'r',
         land: '🇫🇮',
-        title: 'Finland',
+        title: 'Finland (FI)',
         text: 'In dit land is het oplossen van mysteries bijna een nationale sport. Houd je hoofd erbij, want niet alles is wat het lijkt.'
     },
     {
@@ -61,7 +61,7 @@ const doors = [
         deco: '🧦',
         pos: 'c',
         land: '🇩🇪',
-        title: 'Duitsland',
+        title: 'Duitsland (DE)',
         text: 'Een land met een rijke geschiedenis in het brouwen en produceren van drankjes. Vandaag houden we het eens bij iets zonder alcohol.'
     },
     {
@@ -71,7 +71,7 @@ const doors = [
         deco: '❄️',
         pos: 'r',
         land: '🇳🇱',
-        title: 'Nederland',
+        title: 'Nederland (NL)',
         text: 'Een land waar je ze niet alleen op de boerderij tegenkomt, maar waar ze ook een heel andere bestemming kunnen krijgen.'
     },
     {
@@ -81,7 +81,7 @@ const doors = [
         deco: '⛄',
         pos: 'c',
         land: '🇮🇹',
-        title: 'Italië',
+        title: 'Italië (IT)',
         text: 'Dit land staat bekend om zijn liefde voor lekker eten en verfijnde lekkernijen. Soms zit het geluk in een klein, goudkleurig pakketje.'
     },
     {
@@ -89,7 +89,7 @@ const doors = [
         tone: 'green',
         pattern: 'dots',
         land: '🇪🇸',
-        title: 'Spanje',
+        title: 'Spanje (ES)',
         text: '¡Hola! In dit zonnige land weten ze hoe je van het leven geniet. Een beetje Spaanse gezelligheid mag natuurlijk niet ontbreken.'
     },
     {
@@ -97,7 +97,7 @@ const doors = [
         tone: 'sand-l',
         pattern: '',
         land: '🇧🇪',
-        title: 'België',
+        title: 'België (BE)',
         text: 'Dit land staat niet bepaald bekend om zijn lege wegen. Soms duurt een reisje hier langer dan je lief is.'
     },
     {
@@ -105,7 +105,7 @@ const doors = [
         tone: 'red',
         pattern: 'dots',
         land: '🇳🇴',
-        title: 'Noorwegen',
+        title: 'Noorwegen (NO)',
         text: 'In dit land zijn ze wel gewend aan lange, koude winters. Gelukkig weten ze daar hoe je het binnen gezellig en warm maakt.'
     },
     {
@@ -211,7 +211,7 @@ const doors = [
         deco: '🎁',
         pos: 'r',
         land: '🇮🇸',
-        title: 'Ijsland',
+        title: 'Ijsland (IS)',
         text: 'De naam van dit land verklapt eigenlijk al genoeg. Hier weten ze als geen ander wat je met lage temperaturen kunt bereiken.'
     }
 ];
