@@ -269,14 +269,6 @@ main {
 	grid-area: 4/7/6/9;
 }
 
-.foot {
-	max-width: 1100px;
-	margin: 22px auto 0;
-	display: flex;
-	gap: 10px;
-	flex-wrap: wrap;
-}
-.foot button,
 #modal-close {
 	font:
 		600 0.85rem Manrope,
@@ -287,11 +279,6 @@ main {
 	background: transparent;
 	color: var(--ink);
 	cursor: pointer;
-}
-.foot button:hover,
-.foot button[aria-pressed='true'] {
-	background: var(--ink);
-	color: var(--cream);
 }
 
 /* modal */

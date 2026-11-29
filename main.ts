@@ -232,11 +232,9 @@ const doors: Door[] = [
 
 const STORAGE_KEY = 'advent-opened';
 const grid = document.getElementById('grid') as HTMLDivElement;
-const previewBtn = document.getElementById('preview') as HTMLButtonElement;
-const resetBtn = document.getElementById('reset') as HTMLButtonElement;
 const modal = document.getElementById('modal') as HTMLDialogElement;
-
-let preview = false;
+const mode = new URLSearchParams(location.search).get('mode');
+const preview = mode === 'preview';
 let opened = new Set<number>();
 
 function loadOpened(): void {
@@ -344,25 +342,16 @@ function tick(): void {
 	set('cd-seconds', pad(seconds));
 }
 
-previewBtn.addEventListener('click', () => {
-	preview = !preview;
-	previewBtn.setAttribute('aria-pressed', String(preview));
-	previewBtn.textContent = `Preview mode: ${preview ? 'on' : 'off'}`;
-	render();
-});
-
-resetBtn.addEventListener('click', () => {
-	opened.clear();
-	saveOpened();
-	render();
-});
-
 document.getElementById('modal-close')!.addEventListener('click', () => modal.close());
 modal.addEventListener('click', (e) => {
 	if (e.target === modal) modal.close();
 });
 
 loadOpened();
+if (mode === 'close') {
+	opened.clear();
+	saveOpened();
+}
 render();
 tick();
 setInterval(tick, 1000);
