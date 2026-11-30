@@ -125,18 +125,17 @@ const doors: Door[] = [
 	{
 		day: 13,
 		tone: 'sand-l',
-		pattern: '',
-		land: '',
-		title: '',
-		text: ''
+		land: '🇵🇭',
+		title: 'Filipijnen (PH)',
+		text: 'In dit land zijn grappige trends, internetcultuur en opvallende personages nooit ver weg.'
 	},
 	{
 		day: 14,
 		tone: 'sage',
 		pattern: 'stripe',
-		land: '',
-		title: '',
-		text: ''
+		land: '🇹🇼',
+		title: 'Taiwan (TW)',
+		text: 'In dit land is een kleurrijk drankje met verrassende balletjes uitgegroeid tot een echte favoriet. Je kunt er bijna niet omheen!'
 	},
 	{
 		day: 15,
@@ -144,9 +143,9 @@ const doors: Door[] = [
 		pattern: '',
 		deco: '🍬',
 		pos: 'l',
-		land: '',
-		title: '',
-		text: ''
+		land: '🇻🇳',
+		title: 'Vietnam (VN)',
+		text: 'Dit land is een belangrijke speler in de productie van sportkleding en schoenen. Een plek waar heel wat sportieve spullen hun oorsprong vinden.'
 	},
 	{
 		day: 16,
@@ -154,17 +153,16 @@ const doors: Door[] = [
 		pattern: '',
 		deco: '🎅',
 		pos: 'c',
-		land: '',
-		title: '',
-		text: ''
+		land: '🇯🇵',
+		title: 'Japan (JP)',
+		text: 'In dit land is eten soms bijna te mooi om op te eten. Zelfs een hartige klassieker kan hier zomaar een verrassend zoete twist krijgen.'
 	},
 	{
 		day: 17,
 		tone: 'red-d',
-		pattern: '',
-		land: '',
-		title: '',
-		text: ''
+		land: '🇫🇷',
+		title: 'Frankrijk (FR)',
+		text: 'In dit land draait het niet alleen om mode en parfum, maar ook om een beetje extra aandacht voor jezelf.'
 	},
 	{
 		day: 18,
