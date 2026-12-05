@@ -149,7 +149,12 @@ const doors = [
         text: 'In dit land houden ze wel van groots. En soms geldt: hoe groter, hoe beter. Zeker als er iets lekkers bij komt kijken.'
     },
     // Day 19
-    { tone: 'sage' },
+    {
+        tone: 'sage',
+        land: '🇦🇺',
+        title: 'Australië (AU)',
+        text: 'In dit land beginnen ze de dag graag actief. Een voedzaam ontbijt is dan ook een goede basis om de ochtend vol energie door te komen.'
+    },
     // Day 20
     { tone: 'red', deco: '🍪', pos: 'c' },
     // Day 21
