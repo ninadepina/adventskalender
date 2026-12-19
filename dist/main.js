@@ -156,13 +156,39 @@ const doors = [
         text: 'In dit land beginnen ze de dag graag actief. Een voedzaam ontbijt is dan ook een goede basis om de ochtend vol energie door te komen.'
     },
     // Day 20
-    { tone: 'red', deco: '🍪', pos: 'c' },
+    {
+        tone: 'red',
+        deco: '🍪',
+        pos: 'c',
+        land: '🇩🇰',
+        title: 'Denemarken (DK)',
+        text: 'In dit land is fietsen een belangrijk onderdeel van het dagelijks leven. Ook als het weer even niet meewerkt, laten ze zich niet zomaar tegenhouden.'
+    },
     // Day 21
-    { tone: 'sand-l', pattern: 'dots' },
+    {
+        tone: 'sand-l',
+        pattern: 'dots',
+        land: '🇬🇪',
+        title: 'Georgië (GE)',
+        text: 'Dit land wordt gezien als de bakermat van de wijn. Met een wijntraditie van maar liefst 8.000 jaar weten ze hier wel hoe je een goed glas inschenkt.'
+    },
     // Day 22
-    { tone: 'sand', deco: '🛷', pos: 'r' },
+    {
+        tone: 'sand',
+        deco: '🛷',
+        pos: 'r',
+        land: '🇵🇱',
+        title: 'Polen (PL)',
+        text: 'In dit land worden heel wat bekende chocoladetraktaties gemaakt. Zelfs een populaire lekkernij met een knapperig laagje en een zachte vulling komt hier van de productielijn.'
+    },
     // Day 23
-    { tone: 'sand', pattern: 'stripe' },
+    {
+        tone: 'sand',
+        pattern: 'stripe',
+        land: '🇬🇧',
+        title: 'Verenigd Koninkrijk (UK)',
+        text: 'In dit land weten ze wel raad met zoete lekkernijen. Een combinatie van chocolade, marshmallows en allerlei verrassingen maakt het soms een behoorlijk rommelig, maar heerlijk geheel.'
+    },
     // Day 24
     {
         tone: 'green',
