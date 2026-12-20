@@ -179,20 +179,20 @@ const doors: readonly Door[] = [
 	},
 	// Day 21
 	{
-		tone: 'sand-l',
-		pattern: 'dots',
-		land: '🇬🇪',
-		title: 'Georgië (GE)',
-		text: 'Dit land wordt gezien als de bakermat van de wijn. Met een wijntraditie van maar liefst 8.000 jaar weten ze hier wel hoe je een goed glas inschenkt.'
-	},
-	// Day 22
-	{
 		tone: 'sand',
 		deco: '🛷',
 		pos: 'r',
 		land: '🇵🇱',
 		title: 'Polen (PL)',
 		text: 'In dit land worden heel wat bekende chocoladetraktaties gemaakt. Zelfs een populaire lekkernij met een knapperig laagje en een zachte vulling komt hier van de productielijn.'
+	},
+	// Day 22
+	{
+		tone: 'sand-l',
+		pattern: 'dots',
+		land: '🇬🇪',
+		title: 'Georgië (GE)',
+		text: 'Dit land wordt gezien als de bakermat van de wijn. Met een wijntraditie van maar liefst 8.000 jaar weten ze hier wel hoe je een goed glas inschenkt.'
 	},
 	// Day 23
 	{
